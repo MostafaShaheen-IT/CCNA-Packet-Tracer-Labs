@@ -1,6 +1,6 @@
 # CCNA-Packet-Tracer-Labs
 Hands-on Cisco Packet Tracer network lab configurations and documentation for CCNA (200-301) preparation.
-----------------------------------------------------------------------------------------------------------
+
 This repository documents my hands-on network lab configurations and concepts built during my CCNA studies (based on Jeremy's IT Lab).
 ## Completed Packet Tracer Labs
 
@@ -18,12 +18,20 @@ This repository documents my hands-on network lab configurations and concepts bu
 
 ### Day 04: Basic Device Security
 * **Topics Covered:** Securing Cisco IOS CLI access, password encryption.
-* **Key Commands:** `enable secret` `service password-encryption`
+* **Key Commands:** `enable secret`, `service password-encryption`
 
+### Day 05: Ethernet LAN Switching - Part 1 [Theory Module]
+- **Topics Covered:** Layer 2 switching concepts, MAC address table mechanics, frame flooding, and broadcast domain boundaries.
+- **Note:** Theoretical coverage (hands-on configuration lab completed in Day 6).
+  
 ### Day 06: Ethernet LAN Switching
 * **Topics Covered:** MAC address table learning, frame forwarding mechanisms (flooding, filtering, unicast).
 * **Key Commands:** `show mac address-table`, `clear mac address-table dynamic`.
 
+### Day 07: IPv4 Addressing - Part 1 [Theory Module]
+- **Topics Covered:** IPv4 network layer functions, packet headers, address classes, and host vs. network ID boundaries.
+- **Note:** Theoretical coverage (hands-on IP configuration lab completed in Day 8).
+  
 ### Day 08: IPv4 Addresses
 * **Topics Covered:** Assigning static IPv4 addressing schemes, subnet masks, and default gateways to end hosts and router interfaces.
 * **Key Commands:** `ip address`, `no shutdown`, `show ip interface brief`.
