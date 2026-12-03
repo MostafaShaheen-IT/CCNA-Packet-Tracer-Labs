@@ -39,3 +39,6 @@ This repository documents my hands-on network lab configurations and concepts bu
 ### Day 09: Interface Configuration
 * **Topics Covered:** Configuring speed, duplex, interface descriptions, and troubleshooting physical/data-link interface states.
 * **Key Commands:** `speed`, `duplex`, `description`, `show interfaces`.
+### Day 10: routing part(1)
+* **Topics covered:** router routing tables, connected and local routes, how routers choose routes
+* **Key Commands:** `show ip route`
